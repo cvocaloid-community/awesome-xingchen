@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": 1501223909,
+      "full_name": "cedar1-bit/noel-showcase",
+      "reason": "empty repository",
+      "at": "2026-12-17"
+    },
+    {
       "id": 1006315175,
       "full_name": "defeatedperson/xcc",
       "reason": "archived",
@@ -14,6 +20,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1308441030,
+      "full_name": "fluffos/mudlibs",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 858331734,
       "full_name": "LaoZhuJackson/SnowbreakAutoAssistant",
       "reason": "archived",
@@ -23,6 +35,12 @@
       "id": 806407504,
       "full_name": "overflow65537/MAA_SnowBreak",
       "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1455489419,
+      "full_name": "ygx2378/awesome-fable-5-2-games",
+      "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
     }
   ]

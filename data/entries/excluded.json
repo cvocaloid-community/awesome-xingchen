@@ -1,4 +1,29 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 1006315175,
+      "full_name": "defeatedperson/xcc",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 283921040,
+      "full_name": "fengyuecanzhu/FYReader",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 858331734,
+      "full_name": "LaoZhuJackson/SnowbreakAutoAssistant",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 806407504,
+      "full_name": "overflow65537/MAA_SnowBreak",
+      "reason": "archived",
+      "at": "2026-12-17"
+    }
+  ]
 }

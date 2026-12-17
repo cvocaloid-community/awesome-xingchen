@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "lastRun": "2026-12-17T10:10:40Z",
+  "lastRun": "2026-12-17T12:23:04Z",
   "watermark": {
-    "radar": "2026-12-17"
+    "radar": "2026-12-17",
+    "catalog": "2026-12-17"
   },
   "seen": {},
   "cursors": {},

@@ -1,1 +1,6 @@
 {"at":"2026-12-17T10:10:40Z","action":"radar-scan","scanned":0,"queued":0,"excluded":0,"skipped":0,"watermark":"2026-12-17"}
+{"at":"2026-12-17T12:22:49Z","action":"exclude","repo":"fengyuecanzhu/FYReader","id":283921040,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:22:49Z","action":"exclude","repo":"overflow65537/MAA_SnowBreak","id":806407504,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:22:50Z","action":"exclude","repo":"LaoZhuJackson/SnowbreakAutoAssistant","id":858331734,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:22:58Z","action":"exclude","repo":"defeatedperson/xcc","id":1006315175,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:23:04Z","action":"catalog-scan","scanned":199,"queued":0,"excluded":4,"updated":0,"water":"2026-12-17"}

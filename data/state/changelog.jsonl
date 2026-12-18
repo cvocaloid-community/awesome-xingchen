@@ -18,3 +18,5 @@
 {"at":"2026-12-18T03:55:58Z","action":"exclude","repo":"liuleionline/asterra","id":1501500436,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-18T03:55:58Z","action":"exclude","repo":"LicoNeko/BlueArchive-GameDevRoom","id":1501514901,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-18T03:55:58Z","action":"catalog-scan","scanned":254,"queued":0,"excluded":5,"updated":0,"water":"2026-12-18"}
+{"at":"2026-12-18T08:25:01Z","action":"exclude","repo":"boydjacqueline797/jcd","id":1501693249,"reason":"empty","actor":"automation"}
+{"at":"2026-12-18T08:25:03Z","action":"radar-scan","scanned":15,"queued":0,"excluded":1,"skipped":14,"watermark":"2026-12-18"}

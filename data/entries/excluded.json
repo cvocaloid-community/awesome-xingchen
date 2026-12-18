@@ -32,16 +32,46 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1501514901,
+      "full_name": "LicoNeko/BlueArchive-GameDevRoom",
+      "reason": "empty repository",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1501500436,
+      "full_name": "liuleionline/asterra",
+      "reason": "empty repository",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 632024122,
+      "full_name": "MaaXYZ/MaaFramework",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
       "id": 806407504,
       "full_name": "overflow65537/MAA_SnowBreak",
       "reason": "archived",
       "at": "2026-12-17"
     },
     {
+      "id": 1501485810,
+      "full_name": "txert6/aether-duel",
+      "reason": "empty repository",
+      "at": "2026-12-18"
+    },
+    {
       "id": 1455489419,
       "full_name": "ygx2378/awesome-fable-5-2-games",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1501515423,
+      "full_name": "Zar6666/xiaoxiaoyu-christmas",
+      "reason": "empty repository",
+      "at": "2026-12-18"
     }
   ]
 }

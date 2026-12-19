@@ -68,6 +68,12 @@
       "at": "2026-12-18"
     },
     {
+      "id": 523208033,
+      "full_name": "NewLifeX/NewLife.Remoting",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-19"
+    },
+    {
       "id": 1501966089,
       "full_name": "NIU-1-E/lumiere-christmas-tree",
       "reason": "empty repository",
@@ -90,6 +96,12 @@
       "full_name": "txert6/aether-duel",
       "reason": "empty repository",
       "at": "2026-12-18"
+    },
+    {
+      "id": 1502811631,
+      "full_name": "waoo1984-png/oathlands",
+      "reason": "empty repository",
+      "at": "2026-12-19"
     },
     {
       "id": 1501944766,

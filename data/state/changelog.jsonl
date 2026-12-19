@@ -62,3 +62,5 @@
 {"at":"2026-12-19T16:30:53Z","action":"exclude","repo":"llc2r/-","id":1503403382,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-19T16:30:53Z","action":"catalog-scan","scanned":233,"queued":0,"excluded":3,"updated":0,"water":"2026-12-19"}
 {"at":"2026-12-19T18:31:02Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-19"}
+{"at":"2026-12-19T20:52:47Z","action":"exclude","repo":"Guesschoi/guess-xmas","id":1503641584,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-19T20:52:55Z","action":"catalog-scan","scanned":236,"queued":0,"excluded":1,"updated":0,"water":"2026-12-19"}

@@ -62,7 +62,7 @@ _暂无。_
 
 ## 已排除列表
 
-→ 已排除 43 个仓库，名单见 [docs/EXCLUDED.md](docs/EXCLUDED.md)
+→ 已排除 44 个仓库，名单见 [docs/EXCLUDED.md](docs/EXCLUDED.md)
 
 ## 标签排行
 

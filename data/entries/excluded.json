@@ -44,6 +44,12 @@
       "at": "2026-12-18"
     },
     {
+      "id": 1503410313,
+      "full_name": "daguanrenren-crypto/LegacyApple-FlipClock",
+      "reason": "empty repository",
+      "at": "2026-12-19"
+    },
+    {
       "id": 1502889249,
       "full_name": "darkmap4/nmco",
       "reason": "empty",
@@ -126,6 +132,12 @@
       "full_name": "liuleionline/asterra",
       "reason": "empty repository",
       "at": "2026-12-18"
+    },
+    {
+      "id": 1503403382,
+      "full_name": "llc2r/-",
+      "reason": "empty repository",
+      "at": "2026-12-19"
     },
     {
       "id": 632024122,
@@ -240,6 +252,12 @@
       "full_name": "Zar6666/xiaoxiaoyu-christmas",
       "reason": "empty repository",
       "at": "2026-12-18"
+    },
+    {
+      "id": 999539837,
+      "full_name": "Zhang-Ziyong/paper_update",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-19"
     }
   ]
 }

@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": 1502889247,
+      "full_name": "8801chat/qnchu",
+      "reason": "empty",
+      "at": "2026-12-19"
+    },
+    {
       "id": 1502335097,
       "full_name": "a3266360076-maker/vulcan-7-space-base",
       "reason": "empty repository",
@@ -12,6 +18,12 @@
       "full_name": "boydjacqueline797/jcd",
       "reason": "empty",
       "at": "2026-12-18"
+    },
+    {
+      "id": 1502913360,
+      "full_name": "brave-xenon79/wmvir",
+      "reason": "empty",
+      "at": "2026-12-19"
     },
     {
       "id": 1501223909,
@@ -26,10 +38,22 @@
       "at": "2026-12-18"
     },
     {
+      "id": 1502889249,
+      "full_name": "darkmap4/nmco",
+      "reason": "empty",
+      "at": "2026-12-19"
+    },
+    {
       "id": 1006315175,
       "full_name": "defeatedperson/xcc",
       "reason": "archived",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1502913363,
+      "full_name": "eager-zephyr33/jnta",
+      "reason": "empty",
+      "at": "2026-12-19"
     },
     {
       "id": 283921040,
@@ -42,6 +66,12 @@
       "full_name": "fluffos/mudlibs",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1502889250,
+      "full_name": "healtright/wajtu",
+      "reason": "empty",
+      "at": "2026-12-19"
     },
     {
       "id": 858331734,
@@ -68,9 +98,21 @@
       "at": "2026-12-18"
     },
     {
+      "id": 1502913358,
+      "full_name": "nebula9708/lstfn",
+      "reason": "empty",
+      "at": "2026-12-19"
+    },
+    {
       "id": 523208033,
       "full_name": "NewLifeX/NewLife.Remoting",
       "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-19"
+    },
+    {
+      "id": 1502913362,
+      "full_name": "nicud99azct9/lhgep",
+      "reason": "empty",
       "at": "2026-12-19"
     },
     {
@@ -80,10 +122,22 @@
       "at": "2026-12-18"
     },
     {
+      "id": 1502913357,
+      "full_name": "orbit498/jkpdb",
+      "reason": "empty",
+      "at": "2026-12-19"
+    },
+    {
       "id": 806407504,
       "full_name": "overflow65537/MAA_SnowBreak",
       "reason": "archived",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1502913366,
+      "full_name": "rapid-echo55/qkgnz",
+      "reason": "empty",
+      "at": "2026-12-19"
     },
     {
       "id": 1501959462,
@@ -98,6 +152,12 @@
       "at": "2026-12-18"
     },
     {
+      "id": 1502913359,
+      "full_name": "vectorcrisp9/llmi",
+      "reason": "empty",
+      "at": "2026-12-19"
+    },
+    {
       "id": 1502811631,
       "full_name": "waoo1984-png/oathlands",
       "reason": "empty repository",
@@ -108,6 +168,18 @@
       "full_name": "waynenb/stellar-odyssey",
       "reason": "empty repository",
       "at": "2026-12-18"
+    },
+    {
+      "id": 1502913369,
+      "full_name": "willow5248/eblim",
+      "reason": "empty",
+      "at": "2026-12-19"
+    },
+    {
+      "id": 1502889248,
+      "full_name": "xzhangm/qvlm",
+      "reason": "empty",
+      "at": "2026-12-19"
     },
     {
       "id": 1455489419,

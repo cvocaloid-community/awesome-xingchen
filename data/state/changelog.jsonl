@@ -66,3 +66,7 @@
 {"at":"2026-12-19T20:52:55Z","action":"catalog-scan","scanned":236,"queued":0,"excluded":1,"updated":0,"water":"2026-12-19"}
 {"at":"2026-12-19T22:15:03Z","action":"radar-scan","scanned":41,"queued":0,"excluded":0,"skipped":40,"watermark":"2026-12-19"}
 {"at":"2026-12-20T01:08:29Z","action":"radar-scan","scanned":41,"queued":0,"excluded":0,"skipped":40,"watermark":"2026-12-20"}
+{"at":"2026-12-20T03:39:48Z","action":"exclude","repo":"fjy111111/christmas-tree-v17.6","id":1503908851,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T03:39:56Z","action":"exclude","repo":"Archai-Han/arch-master-atlas","id":1503941007,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T03:39:56Z","action":"exclude","repo":"KongBai233/Fuchun-Shanju","id":1503919763,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T03:39:56Z","action":"catalog-scan","scanned":239,"queued":0,"excluded":3,"updated":0,"water":"2026-12-20"}

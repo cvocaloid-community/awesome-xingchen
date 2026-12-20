@@ -71,3 +71,8 @@
 {"at":"2026-12-20T03:39:56Z","action":"exclude","repo":"KongBai233/Fuchun-Shanju","id":1503919763,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-20T03:39:56Z","action":"catalog-scan","scanned":239,"queued":0,"excluded":3,"updated":0,"water":"2026-12-20"}
 {"at":"2026-12-20T06:30:33Z","action":"radar-scan","scanned":11,"queued":0,"excluded":0,"skipped":11,"watermark":"2026-12-20"}
+{"at":"2026-12-20T11:38:16Z","action":"exclude","repo":"andysingal/llm-course","id":681455868,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-20T11:38:21Z","action":"exclude","repo":"zzxso/noel-aurora","id":1504281483,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T11:38:25Z","action":"exclude","repo":"yu0107an/antigravity-theme-pixel-pendant","id":1504272520,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T11:38:25Z","action":"exclude","repo":"nangongyanya/stardraft","id":1504242105,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T11:38:26Z","action":"catalog-scan","scanned":227,"queued":0,"excluded":4,"updated":0,"water":"2026-12-20"}

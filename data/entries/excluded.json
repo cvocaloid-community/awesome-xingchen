@@ -20,6 +20,12 @@
       "at": "2026-12-19"
     },
     {
+      "id": 681455868,
+      "full_name": "andysingal/llm-course",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-20"
+    },
+    {
       "id": 1503941007,
       "full_name": "Archai-Han/arch-master-atlas",
       "reason": "empty repository",
@@ -170,6 +176,12 @@
       "at": "2026-12-18"
     },
     {
+      "id": 1504242105,
+      "full_name": "nangongyanya/stardraft",
+      "reason": "empty repository",
+      "at": "2026-12-20"
+    },
+    {
       "id": 1502913358,
       "full_name": "nebula9708/lstfn",
       "reason": "empty",
@@ -272,6 +284,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1504272520,
+      "full_name": "yu0107an/antigravity-theme-pixel-pendant",
+      "reason": "empty repository",
+      "at": "2026-12-20"
+    },
+    {
       "id": 1501515423,
       "full_name": "Zar6666/xiaoxiaoyu-christmas",
       "reason": "empty repository",
@@ -282,6 +300,12 @@
       "full_name": "Zhang-Ziyong/paper_update",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-19"
+    },
+    {
+      "id": 1504281483,
+      "full_name": "zzxso/noel-aurora",
+      "reason": "empty repository",
+      "at": "2026-12-20"
     }
   ]
 }

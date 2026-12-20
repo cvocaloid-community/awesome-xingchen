@@ -70,3 +70,4 @@
 {"at":"2026-12-20T03:39:56Z","action":"exclude","repo":"Archai-Han/arch-master-atlas","id":1503941007,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-20T03:39:56Z","action":"exclude","repo":"KongBai233/Fuchun-Shanju","id":1503919763,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-20T03:39:56Z","action":"catalog-scan","scanned":239,"queued":0,"excluded":3,"updated":0,"water":"2026-12-20"}
+{"at":"2026-12-20T06:30:33Z","action":"radar-scan","scanned":11,"queued":0,"excluded":0,"skipped":11,"watermark":"2026-12-20"}

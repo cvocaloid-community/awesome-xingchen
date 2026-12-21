@@ -88,3 +88,12 @@
 {"at":"2026-12-21T03:57:11Z","action":"exclude","repo":"Rosemachinegun/Starfall","id":1505080435,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-21T03:57:17Z","action":"catalog-scan","scanned":250,"queued":0,"excluded":2,"updated":0,"water":"2026-12-21"}
 {"at":"2026-12-21T09:11:48Z","action":"radar-scan","scanned":6,"queued":0,"excluded":0,"skipped":6,"watermark":"2026-12-21"}
+{"at":"2026-12-21T14:14:30Z","action":"exclude","repo":"SteveSun-qixing/Music-Visualization-Exploring","id":1505705557,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T14:14:31Z","action":"exclude","repo":"ChenL0007/ar-christmas-tree","id":1505671629,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T14:14:34Z","action":"exclude","repo":"finaljoke/starlight-neko","id":1505698907,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T14:14:34Z","action":"exclude","repo":"piner11111/hongloumeng-star","id":1505688219,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T14:14:34Z","action":"exclude","repo":"rylynnall/starwish","id":1505698199,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T14:14:34Z","action":"exclude","repo":"zhangh43/20zhongscms","id":1505710372,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T14:14:34Z","action":"exclude","repo":"l1hang/cyber-merit","id":1505724359,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T14:14:34Z","action":"exclude","repo":"hjjhggjjhhhg/history-campaign-map-video","id":1505735670,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T14:14:34Z","action":"catalog-scan","scanned":257,"queued":0,"excluded":8,"updated":0,"water":"2026-12-21"}

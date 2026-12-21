@@ -97,3 +97,4 @@
 {"at":"2026-12-21T14:14:34Z","action":"exclude","repo":"l1hang/cyber-merit","id":1505724359,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-21T14:14:34Z","action":"exclude","repo":"hjjhggjjhhhg/history-campaign-map-video","id":1505735670,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-21T14:14:34Z","action":"catalog-scan","scanned":257,"queued":0,"excluded":8,"updated":0,"water":"2026-12-21"}
+{"at":"2026-12-21T19:08:03Z","action":"radar-scan","scanned":10,"queued":0,"excluded":0,"skipped":10,"watermark":"2026-12-21"}

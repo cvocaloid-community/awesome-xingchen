@@ -84,3 +84,6 @@
 {"at":"2026-12-20T21:05:26Z","action":"catalog-scan","scanned":236,"queued":0,"excluded":0,"updated":0,"water":"2026-12-20"}
 {"at":"2026-12-20T22:31:01Z","action":"radar-scan","scanned":16,"queued":0,"excluded":0,"skipped":15,"watermark":"2026-12-20"}
 {"at":"2026-12-21T02:16:09Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-21"}
+{"at":"2026-12-21T03:57:02Z","action":"exclude","repo":"NewLifeX/Stardust","id":155994493,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-21T03:57:11Z","action":"exclude","repo":"Rosemachinegun/Starfall","id":1505080435,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T03:57:17Z","action":"catalog-scan","scanned":250,"queued":0,"excluded":2,"updated":0,"water":"2026-12-21"}

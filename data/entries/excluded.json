@@ -248,6 +248,12 @@
       "at": "2026-12-18"
     },
     {
+      "id": 597955944,
+      "full_name": "nixgnot/WOTR-CONTENTS-MODS-CN",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-22"
+    },
+    {
       "id": 1502913357,
       "full_name": "orbit498/jkpdb",
       "reason": "empty",

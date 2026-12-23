@@ -62,7 +62,7 @@ _None._
 
 ## Excluded
 
-→ 71 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
+→ 75 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
 
 ## By tag
 

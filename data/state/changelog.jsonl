@@ -134,3 +134,6 @@
 {"at":"2026-12-23T22:35:12Z","action":"catalog-scan","scanned":250,"queued":0,"excluded":1,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T23:08:30Z","action":"radar-scan","scanned":25,"queued":0,"excluded":0,"skipped":22,"watermark":"2026-12-23"}
 {"at":"2026-12-24T03:24:09Z","action":"radar-scan","scanned":26,"queued":0,"excluded":0,"skipped":23,"watermark":"2026-12-24"}
+{"at":"2026-12-24T04:53:03Z","action":"exclude","repo":"xuyu3hen/novel","id":1509364119,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-24T04:53:03Z","action":"exclude","repo":"peterliu0620/plane-war","id":1509614673,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-24T04:53:03Z","action":"catalog-scan","scanned":258,"queued":0,"excluded":2,"updated":0,"water":"2026-12-24"}

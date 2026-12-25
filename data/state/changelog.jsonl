@@ -147,3 +147,8 @@
 {"at":"2026-12-24T22:29:14Z","action":"exclude","repo":"2426-BingXianXie/ChristmasTree","id":1510653623,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-24T22:29:14Z","action":"catalog-scan","scanned":254,"queued":0,"excluded":1,"updated":0,"water":"2026-12-24"}
 {"at":"2026-12-24T23:32:19Z","action":"radar-scan","scanned":24,"queued":0,"excluded":0,"skipped":24,"watermark":"2026-12-24"}
+{"at":"2026-12-25T04:40:00Z","action":"exclude","repo":"1592554701/sunpanel-theme-studio","id":1510921708,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T04:40:01Z","action":"exclude","repo":"dachengzi90520/Merry-Christmas","id":1510922886,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T04:40:01Z","action":"exclude","repo":"Belate-stay/MarryChristmas","id":1510910455,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T04:40:01Z","action":"exclude","repo":"day7post/christmas-starlight","id":1510918230,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T04:40:01Z","action":"catalog-scan","scanned":257,"queued":0,"excluded":4,"updated":0,"water":"2026-12-25"}

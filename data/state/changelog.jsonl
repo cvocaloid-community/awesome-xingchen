@@ -157,3 +157,4 @@
 {"at":"2026-12-25T13:03:39Z","action":"exclude","repo":"Licy-0802/Licy-Model-Motion","id":1511370846,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-25T13:03:39Z","action":"catalog-scan","scanned":231,"queued":0,"excluded":2,"updated":0,"water":"2026-12-25"}
 {"at":"2026-12-25T14:50:51Z","action":"radar-scan","scanned":12,"queued":0,"excluded":0,"skipped":12,"watermark":"2026-12-25"}
+{"at":"2026-12-25T20:36:55Z","action":"radar-scan","scanned":14,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-12-25"}

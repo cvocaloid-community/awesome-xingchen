@@ -153,3 +153,6 @@
 {"at":"2026-12-25T04:40:01Z","action":"exclude","repo":"day7post/christmas-starlight","id":1510918230,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-25T04:40:01Z","action":"catalog-scan","scanned":257,"queued":0,"excluded":4,"updated":0,"water":"2026-12-25"}
 {"at":"2026-12-25T06:18:04Z","action":"radar-scan","scanned":27,"queued":0,"excluded":0,"skipped":27,"watermark":"2026-12-25"}
+{"at":"2026-12-25T13:03:39Z","action":"exclude","repo":"Charles-KUI/hk-christmas-popup-book","id":1511341126,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T13:03:39Z","action":"exclude","repo":"Licy-0802/Licy-Model-Motion","id":1511370846,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T13:03:39Z","action":"catalog-scan","scanned":231,"queued":0,"excluded":2,"updated":0,"water":"2026-12-25"}

@@ -160,3 +160,4 @@
 {"at":"2026-12-25T20:36:55Z","action":"radar-scan","scanned":14,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-12-25"}
 {"at":"2026-12-25T22:29:22Z","action":"exclude","repo":"SOYS1/piaobo-xingchen","id":1511584692,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-25T22:29:22Z","action":"catalog-scan","scanned":237,"queued":0,"excluded":1,"updated":0,"water":"2026-12-25"}
+{"at":"2026-12-26T01:16:12Z","action":"radar-scan","scanned":18,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-12-26"}

@@ -176,3 +176,8 @@
 {"at":"2026-12-27T04:19:33Z","action":"exclude","repo":"zhoudev49/universe-atlas","id":1513301966,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-27T04:19:33Z","action":"catalog-scan","scanned":251,"queued":0,"excluded":2,"updated":0,"water":"2026-12-27"}
 {"at":"2026-12-27T05:55:03Z","action":"radar-scan","scanned":41,"queued":0,"excluded":0,"skipped":39,"watermark":"2026-12-27"}
+{"at":"2026-12-27T12:40:06Z","action":"exclude","repo":"zzz11122233/star-merge","id":1513709477,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T12:40:12Z","action":"exclude","repo":"Confessur/fanren-3d","id":1513676329,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T12:40:14Z","action":"exclude","repo":"Huazhonguniversitystudent/Jinshui-First-AI-Experience","id":1513699879,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T12:40:18Z","action":"exclude","repo":"dav-niu474/ai-actor-studio","id":1513687088,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T12:40:18Z","action":"catalog-scan","scanned":230,"queued":0,"excluded":4,"updated":0,"water":"2026-12-27"}

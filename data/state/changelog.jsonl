@@ -172,3 +172,6 @@
 {"at":"2026-12-26T21:23:48Z","action":"exclude","repo":"LStar404/LStar404.github.io","id":1512997035,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-26T21:23:48Z","action":"catalog-scan","scanned":247,"queued":0,"excluded":1,"updated":0,"water":"2026-12-26"}
 {"at":"2026-12-26T23:43:52Z","action":"radar-scan","scanned":37,"queued":0,"excluded":0,"skipped":35,"watermark":"2026-12-26"}
+{"at":"2026-12-27T04:19:30Z","action":"exclude","repo":"shenqiyu376-ai/astral-bastion","id":1513287176,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T04:19:33Z","action":"exclude","repo":"zhoudev49/universe-atlas","id":1513301966,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T04:19:33Z","action":"catalog-scan","scanned":251,"queued":0,"excluded":2,"updated":0,"water":"2026-12-27"}

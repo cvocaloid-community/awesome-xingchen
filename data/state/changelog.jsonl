@@ -182,3 +182,4 @@
 {"at":"2026-12-27T12:40:18Z","action":"exclude","repo":"dav-niu474/ai-actor-studio","id":1513687088,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-27T12:40:18Z","action":"catalog-scan","scanned":230,"queued":0,"excluded":4,"updated":0,"water":"2026-12-27"}
 {"at":"2026-12-27T13:30:26Z","action":"radar-scan","scanned":33,"queued":0,"excluded":0,"skipped":33,"watermark":"2026-12-27"}
+{"at":"2026-12-27T18:55:21Z","action":"radar-scan","scanned":37,"queued":0,"excluded":0,"skipped":37,"watermark":"2026-12-27"}

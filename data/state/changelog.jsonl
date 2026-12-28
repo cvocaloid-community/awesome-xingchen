@@ -196,3 +196,4 @@
 {"at":"2026-12-28T15:35:13Z","action":"exclude","repo":"chennianlaobai/three-body-simulation","id":1515301466,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-28T15:35:13Z","action":"exclude","repo":"liangdabiao/painterly-onecut-cinema","id":1515327601,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-28T15:35:13Z","action":"catalog-scan","scanned":245,"queued":0,"excluded":4,"updated":0,"water":"2026-12-28"}
+{"at":"2026-12-28T22:36:23Z","action":"radar-scan","scanned":27,"queued":0,"excluded":0,"skipped":26,"watermark":"2026-12-28"}

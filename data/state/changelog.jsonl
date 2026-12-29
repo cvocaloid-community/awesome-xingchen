@@ -201,3 +201,4 @@
 {"at":"2026-12-29T01:29:30Z","action":"catalog-scan","scanned":263,"queued":0,"excluded":1,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-29T02:22:14Z","action":"exclude","repo":"calm-Ltj/COSMOS","id":1515948613,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-29T02:22:26Z","action":"catalog-scan","scanned":107,"queued":0,"excluded":1,"updated":0,"water":"2026-12-29"}
+{"at":"2026-12-29T04:41:13Z","action":"radar-scan","scanned":30,"queued":0,"excluded":0,"skipped":28,"watermark":"2026-12-29"}

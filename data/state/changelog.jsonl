@@ -203,3 +203,9 @@
 {"at":"2026-12-29T02:22:26Z","action":"catalog-scan","scanned":107,"queued":0,"excluded":1,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-29T04:41:13Z","action":"radar-scan","scanned":30,"queued":0,"excluded":0,"skipped":28,"watermark":"2026-12-29"}
 {"at":"2026-12-29T13:38:23Z","action":"radar-scan","scanned":23,"queued":0,"excluded":0,"skipped":22,"watermark":"2026-12-29"}
+{"at":"2026-12-29T14:33:45Z","action":"exclude","repo":"faertong123/Stardust-Neko-Pointers","id":1516684948,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T14:34:08Z","action":"exclude","repo":"miditi/zeno-tortoise","id":1516688204,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T14:34:09Z","action":"exclude","repo":"mujinhua416/windwitch","id":1516711077,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T14:34:14Z","action":"exclude","repo":"Jason1186462/stardew-little-valley-web","id":1516710590,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T14:34:14Z","action":"exclude","repo":"Yunxiao125/yxPcButler","id":1516706663,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T14:34:14Z","action":"catalog-scan","scanned":255,"queued":0,"excluded":5,"updated":0,"water":"2026-12-29"}

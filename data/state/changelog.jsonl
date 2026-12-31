@@ -231,3 +231,4 @@
 {"at":"2026-12-31T13:54:00Z","action":"exclude","repo":"lzrsama/starrail","id":1519522151,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-31T13:54:00Z","action":"exclude","repo":"Xiz190/Xiz190","id":1519204188,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-31T13:54:00Z","action":"catalog-scan","scanned":257,"queued":0,"excluded":4,"updated":0,"water":"2026-12-31"}
+{"at":"2026-12-31T15:22:56Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":19,"watermark":"2026-12-31"}

@@ -239,3 +239,4 @@
 {"at":"2027-01-01T05:22:53Z","action":"exclude","repo":"jakbob-hub/sonic-blind-box","id":1520177112,"reason":"empty repository","actor":"automation"}
 {"at":"2027-01-01T05:22:53Z","action":"exclude","repo":"SagaLabs2025/SagaMediaResource","id":1520117480,"reason":"empty repository","actor":"automation"}
 {"at":"2027-01-01T05:22:53Z","action":"catalog-scan","scanned":273,"queued":0,"excluded":3,"updated":0,"water":"2027-01-01"}
+{"at":"2027-01-01T11:17:29Z","action":"radar-scan","scanned":14,"queued":0,"excluded":0,"skipped":14,"watermark":"2027-01-01"}

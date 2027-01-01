@@ -235,3 +235,7 @@
 {"at":"2026-12-31T21:54:58Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-31"}
 {"at":"2026-12-31T23:09:47Z","action":"catalog-scan","scanned":263,"queued":0,"excluded":0,"updated":0,"water":"2026-12-31"}
 {"at":"2027-01-01T02:48:28Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":16,"watermark":"2027-01-01"}
+{"at":"2027-01-01T05:22:53Z","action":"exclude","repo":"Mu-scorpio/starbloom","id":1520183043,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-01T05:22:53Z","action":"exclude","repo":"jakbob-hub/sonic-blind-box","id":1520177112,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-01T05:22:53Z","action":"exclude","repo":"SagaLabs2025/SagaMediaResource","id":1520117480,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-01T05:22:53Z","action":"catalog-scan","scanned":273,"queued":0,"excluded":3,"updated":0,"water":"2027-01-01"}

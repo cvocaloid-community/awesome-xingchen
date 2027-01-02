@@ -249,3 +249,4 @@
 {"at":"2027-01-02T04:51:44Z","action":"exclude","repo":"ziqiwang275-netizen/mifeng","id":1521311793,"reason":"empty repository","actor":"automation"}
 {"at":"2027-01-02T04:51:44Z","action":"exclude","repo":"HWZ-ch/weilong-desktop-pet","id":1521322176,"reason":"empty repository","actor":"automation"}
 {"at":"2027-01-02T04:51:44Z","action":"catalog-scan","scanned":264,"queued":0,"excluded":3,"updated":0,"water":"2027-01-02"}
+{"at":"2027-01-02T07:51:38Z","action":"radar-scan","scanned":12,"queued":0,"excluded":0,"skipped":12,"watermark":"2027-01-02"}

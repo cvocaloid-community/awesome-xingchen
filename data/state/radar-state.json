@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRun": "2027-01-02T13:00:28Z",
+  "lastRun": "2027-01-02T15:25:57Z",
   "watermark": {
     "radar": "2027-01-02",
     "catalog": "2027-01-02"
@@ -8,5 +8,5 @@
   "seen": {},
   "cursors": {},
   "tombstones": [],
-  "lastIssueRun": "2027-01-02T07:51:38Z"
+  "lastIssueRun": "2027-01-02T15:25:58Z"
 }
